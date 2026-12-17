@@ -56,6 +56,8 @@ message may remain visible if an API request fails.
 Users cannot remove saved vehicles from the website.
 Recall results do not show if a vehicle has been repaired.
 
+Saved vehicles are shared between all users because CarSafe does not currently support individual user accounts.
+
 ## Future Development
 
 Future updates could allow users to remove saved vehicles and create accounts. Error handling could be improved. The website could also be improved for mobile devices.

@@ -12,14 +12,20 @@ async function getVehicles() {
             model: vehicle.model
         });
 
-        document.getElementById('savedVehicles').innerHTML +=
-            `<tr>
-                <td>${vehicle.vin === null ? 'No VIN, Generic Search' : vehicle.vin}</td>
-                <td>${vehicle.year}</td>
-                <td>${vehicle.make}</td>
-                <td>${vehicle.model}</td>
-                <td><a href="Home.html?${params}">View Vehicle</a></td>
-                        </tr>`;
+        const row = document.createElement('tr');
+
+        row.insertCell().textContent = vehicle.vin === null ? 'No VIN, Generic Search' : vehicle.vin;
+        row.insertCell().textContent = vehicle.year;
+        row.insertCell().textContent = vehicle.make;
+        row.insertCell().textContent = vehicle.model;
+
+        const link = document.createElement('a');
+        link.href = `Home.html?${params}`;
+        link.textContent = 'View Vehicle';
+
+        row.insertCell().appendChild(link);
+
+        document.getElementById('savedVehicles').appendChild(row);
     }
 
     new DataTable('#vehicleTable');

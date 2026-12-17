@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CarSafe - Saved Vehicles</title>
+    <link rel="stylesheet" href="https://cdn.datatables.net/2.3.5/css/dataTables.dataTables.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.datatables.net/2.3.5/js/dataTables.min.js"></script>
+    <script src="Saved.js" defer></script>
+</head>
+<body>
+    <nav>
+        <h1>CarSafe</h1>
+        <ul>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="Saved.html">Saved Vehicles</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Help.html">Help</a></li>
+        </ul>
+    </nav>
+
+    <h1>Saved Vehicles</h1>
+    <p>View your previously saved vehicles.</p>
+
+    <div class="section">
+        <h2>Your Vehicles</h2>
+        <table id="vehicleTable">
+            <thead>
+                <tr>
+                    <th>VIN</th>
+                    <th>Year</th>
+                    <th>Make</th>
+                    <th>Model</th>
+                    <th>Details</th>
+                </tr>
+            </thead>
+            <tbody id="savedVehicles"></tbody>
+        </table>
+    </div>
+</body>
+</html>

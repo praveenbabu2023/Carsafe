@@ -1,0 +1,160 @@
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+nav {
+    background-color: #173b63;
+    color: white;
+    padding: 15px;
+}
+
+nav h1 {
+    display: inline-block;
+    margin: 0;
+}
+
+nav ul {
+    list-style-type: none;
+    float: right;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+
+nav li:hover {
+    background-color: #3974ad;
+}
+
+body > h1, body > p {
+    margin-left: 3%;
+}
+
+.section {
+    border: 1px solid black;
+    margin: 30px 3%;
+    padding: 20px;
+}
+
+form {
+    margin-top: 20px;
+}
+
+input, select, button {
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    background-color: lightgray;
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+#vin {
+    width: 60%;
+}
+
+#vehicleForm {
+    display: none;
+}
+
+.results {
+    display: flex;
+    margin: 30px 3%;
+}
+
+.vehicleInfo {
+    width: 40%;
+    border: 1px solid black;
+    padding: 15px;
+    margin-right: 2%;
+}
+
+.recallInfo {
+    width: 60%;
+    border: 1px solid black;
+    padding: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: lightgray;
+}
+
+#saveVehicle {
+    margin-left: 3%;
+}
+
+#loading {
+    display: none;
+    margin: 30px 3%;
+    font-weight: bold;
+}
+
+#vehicleTable th,
+#vehicleTable td {
+    text-align: left;
+}
+
+.dt-container {
+    background-color: white;
+    color: black;
+}
+
+.dt-container button {
+    background-color: white;
+    color: black;
+}
+
+.dt-container input,
+.dt-container select {
+    background-color: white;
+    color: black;
+}
+
+.dt-paging nav {
+    background-color: white;
+    color: black;
+    padding: 0;
+}
+
+#vehicleTable th.dt-type-numeric {
+    text-align: left;
+}
+
+#vehicleTable th.dt-type-numeric .dt-column-header {
+    flex-direction: row;
+}
+
+#vehicleTable .dt-column-order::before,
+#vehicleTable .dt-column-order::after {
+    color: black;
+    opacity: 0.4;
+}
+
+#vehicleTable .dt-ordering-asc .dt-column-order::before,
+#vehicleTable .dt-ordering-desc .dt-column-order::after {
+    opacity: 1;
+}

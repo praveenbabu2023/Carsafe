@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CarSafe - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@popperjs/core@2"></script>
+    <script src="https://unpkg.com/tippy.js@6"></script>
+    <script src="Home.js" defer></script>
+</head>
+<body>
+
+    <nav>
+        <h1>CarSafe</h1>
+        <ul>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="Saved.html">Saved Vehicles</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Help.html">Help</a></li>
+        </ul>
+    </nav>
+
+    <h1>CarSafe</h1>
+    <p>Check vehicle details and recalls using your VIN or vehicle information.</p>
+
+    <div class="section">
+        <h2>Find Your Vehicle</h2>
+
+        <input type="radio" id="vinSearch" name="searchType" checked>
+        <label for="vinSearch">Search by VIN</label>
+
+        <input type="radio" id="vehicleSearch" name="searchType">
+        <label for="vehicleSearch">Search by Year/Make/Model</label>
+
+        <form id="vinForm">
+            <label for="vin">Enter VIN:</label>
+            <input type="text" id="vin" placeholder="Enter 17-character VIN" required>
+            <button type="submit">Search</button>
+        </form>
+
+        <form id="vehicleForm">
+            <label for="year">Year:</label>
+            <input type="number" id="year" required>
+
+            <label for="make">Make:</label>
+            <select id="make" required></select>
+
+            <label for="model">Model:</label>
+            <select id="model" required></select>
+
+            <button type="submit">Search</button>
+        </form>
+    </div>
+
+    <p id="loading">Retrieving vehicle information and recalls. Please wait...</p>
+
+    <div class="results" id="results">
+        <div class="vehicleInfo">
+            <h2>Vehicle Information</h2>
+
+            <table>
+                <tr>
+                    <th>Make</th>
+                    <td id="resultMake">-</td>
+                </tr>
+                <tr>
+                    <th>Model</th>
+                    <td id="resultModel">-</td>
+                </tr>
+                <tr>
+                    <th>Model Year</th>
+                    <td id="resultYear">-</td>
+                </tr>
+                <tr>
+                    <th>Body Class</th>
+                    <td id="resultBody">-</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="recallInfo">
+            <h2>Recall Information</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Recall Number</th>
+                        <th>Summary</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody id="recallResults">
+                    <tr>
+                        <td colspan="3">No results yet.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <button id="saveVehicle">Save Vehicle</button>
+
+</body>
+</html>

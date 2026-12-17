@@ -33,7 +33,6 @@ async function searchVIN(event) {
     });
 
     const data = await response.json();
-    data.Results.sort((a, b) => a.MakeName.localeCompare(b.MakeName));
     const vehicle = data.Results[0];
     currentVIN = vehicle.VIN;
 

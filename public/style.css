@@ -144,17 +144,3 @@ th {
     text-align: left;
 }
 
-#vehicleTable th.dt-type-numeric .dt-column-header {
-    flex-direction: row;
-}
-
-#vehicleTable .dt-column-order::before,
-#vehicleTable .dt-column-order::after {
-    color: black;
-    opacity: 0.4;
-}
-
-#vehicleTable .dt-ordering-asc .dt-column-order::before,
-#vehicleTable .dt-ordering-desc .dt-column-order::after {
-    opacity: 1;
-}
